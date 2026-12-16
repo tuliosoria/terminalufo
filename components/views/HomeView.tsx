@@ -20,7 +20,7 @@ export function HomeView({ locale }: { locale: Locale }) {
 
         <div className="mb-12 flex flex-wrap items-center justify-center gap-4">
           <a
-            href={localizedPath(locale, c.launchCta.href)}
+            href={c.launchCta.href}
             className="rounded bg-terminal-green px-6 py-3 font-ui text-sm font-bold uppercase tracking-wider text-terminal-bg transition hover:bg-opacity-90"
           >
             {c.launchCta.label}

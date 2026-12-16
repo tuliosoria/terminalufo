@@ -27,5 +27,15 @@ test("Terminal UFO launch pages exist with core copy", () => {
   assert.match(text("components/views/GamesView.tsx"), /COMING SOON|comingSoon/);
   assert.match(text("components/views/FilesView.tsx"), /fictionNotice|filesIntroNotice/);
   assert.match(text("lib/content/site.ts"), /launchCta[\s\S]*label:\s*"Play the Game"/);
-  assert.match(text("lib/content/site.ts"), /launchCta[\s\S]*href:\s*"\/game"/);
+});
+
+test("game detail has a localized, same-tab link to the playable terminal", () => {
+  assert.match(text("lib/content/site.ts"), /varginhaGameUrl = "https:\/\/game\.terminalufo\.com\/"/);
+  assert.match(text("lib/content/site.ts"), /launchCta[\s\S]*href:\s*varginhaGameUrl/);
+  for (const path of ["components/views/HomeView.tsx", "components/views/GameView.tsx"]) {
+    assert.match(text(path), /<a\s+href=\{c\.launchCta\.href\}/);
+  }
+  for (const locale of ["pt-BR", "es"]) {
+    assert.match(text(`lib/content/i18n/${locale}/index.ts`), /launchCta[\s\S]*href:\s*varginhaGameUrl/);
+  }
 });

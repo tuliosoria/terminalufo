@@ -16,6 +16,12 @@ export function GameView({ locale }: { locale: Locale }) {
       />
 
       <Section eyebrow={t(locale, "game.eyebrow")} title={c.gameTitle} className="text-center">
+        <a
+          href={c.launchCta.href}
+          className="mb-6 inline-block rounded bg-terminal-green px-6 py-3 font-ui text-sm font-bold uppercase tracking-wider text-terminal-bg transition hover:bg-opacity-90"
+        >
+          {c.launchCta.label}
+        </a>
         <div className="mx-auto max-w-3xl">
           <Terminal lines={c.ufo74Lines} title="access-terminal.sh" />
         </div>

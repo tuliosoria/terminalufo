@@ -6,6 +6,8 @@
  * the strings, and re-export it from here.
  */
 
+import { varginhaGameUrl } from "../../site";
+
 import type {
   TerminalLine,
   Mechanic,
@@ -22,7 +24,7 @@ import type {
 
 export const launchCta: CallToAction = {
   label: "Jugar el Juego",
-  href: "/game"
+  href: varginhaGameUrl
 };
 
 // ============================================================================
