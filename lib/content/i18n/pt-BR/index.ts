@@ -7,6 +7,8 @@
  * English value automatically.
  */
 
+import { varginhaGameUrl } from "../../site";
+
 import type {
   TerminalLine,
   Mechanic,
@@ -23,7 +25,7 @@ import type {
 
 export const launchCta: CallToAction = {
   label: "Jogar o Jogo",
-  href: "/game"
+  href: varginhaGameUrl
 };
 
 // ============================================================================

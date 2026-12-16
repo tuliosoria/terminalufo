@@ -2,6 +2,8 @@ import type { NavItem, CallToAction } from "./types";
 
 export const siteUrl = "https://www.terminalufo.com";
 
+export const varginhaGameUrl = "https://game.terminalufo.com/";
+
 export const siteNav: NavItem[] = [
   { label: "GAME", href: "/game" },
   { label: "VARGINHA", href: "/varginha" },
@@ -12,5 +14,5 @@ export const siteNav: NavItem[] = [
 
 export const launchCta: CallToAction = {
   label: "Play the Game",
-  href: "/game"
+  href: varginhaGameUrl
 };
